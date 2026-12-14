@@ -2,6 +2,7 @@
  * Clase que representa una carta de un juego de cartas de coches
  */
 public class Carta {
+    // TODO 11: constantes
 
     private String nombre;
     private String pais;
@@ -9,8 +10,6 @@ public class Carta {
     private int potencia;
     private int velocidad;
     private double consumo;
-
-    // TODO 11: constantes
 
     //region atributos
     // TODO 12: atributos
