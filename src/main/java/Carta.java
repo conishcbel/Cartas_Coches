@@ -3,6 +3,13 @@
  */
 public class Carta {
 
+    private String nombre;
+    private String pais;
+    private int motor;
+    private int potencia;
+    private int velocidad;
+    private double consumo;
+
     // TODO 11: constantes
 
     //region atributos
@@ -26,6 +33,7 @@ public class Carta {
      * @param velocidad Velocidad máxima
      * @param consumo Consumo en litros a los 100 km
      */
+
     public Carta(String nombre, String pais, int motor, int potencia, int velocidad, double consumo) {
         // TODO 14: Carta 2
     }
